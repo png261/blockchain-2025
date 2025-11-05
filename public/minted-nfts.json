@@ -1,0 +1,40 @@
+{
+  "mintedTokens": [
+    {
+      "tokenId": "1",
+      "owner": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+      "ownerName": "Owner",
+      "uri": "ipfs://bafkreiaoua5gbigf4l5yqi2k3nv5gqyjpfsxcmy5lr3ntzg7d2uyeysr6q",
+      "description": "NFT #1 - Geometric Art"
+    },
+    {
+      "tokenId": "2",
+      "owner": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+      "ownerName": "Owner",
+      "uri": "ipfs://bafkreig6cmyg4d43epgm3eg4rkupafbqwfqfh7kh3hhcsy7ezxgcsexdpy",
+      "description": "NFT #2 - Abstract Pattern"
+    },
+    {
+      "tokenId": "3",
+      "owner": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+      "ownerName": "Alice",
+      "uri": "ipfs://bafkreihlpurqfymqd2d3uj3twsokji3yrv6awcofftmfvyxrpqhxfyv3e4",
+      "description": "NFT #3 - Digital Landscape"
+    },
+    {
+      "tokenId": "4",
+      "owner": "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
+      "ownerName": "Bob",
+      "uri": "ipfs://bafybeigdyrzt5sfp7udm7hu76uh7y26nf3efuylqabf3oclgtqy55fbzdi",
+      "description": "NFT #4 - Pixel Art"
+    },
+    {
+      "tokenId": "5",
+      "owner": "0x90F79bf6EB2c4f870365E785982E1f101E93b906",
+      "ownerName": "Charlie",
+      "uri": "ipfs://QmTy8w65yBXgyfG2ZBg5TrfB2hPjrDQH3RCQFJGkARStJb",
+      "description": "NFT #5 - Colorful Design"
+    }
+  ],
+  "totalMinted": "5"
+}
